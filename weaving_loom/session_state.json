@@ -1,0 +1,258 @@
+{
+  "system_identity": "Klan_Siostr_Kuramoto_V1.0",
+  "active_axis": 14,
+  "active_minimodules": [
+    "Minimodule I: Palindromic Mixtum & Kamea Rotation (GER-M-M-M-GER)",
+    "Minimodule II: Self-Referential Logic & Ontology Loop",
+    "Minimodule III: Optical & Chromatic Steganography Pipeline",
+    "Minimodule IV: Genesis Crypto, Geodetic & Esoteric Archaeology",
+    "Minimodule V: Triadic Kuramoto Crabwalk Cluster (R = 0.9844)"
+  ],
+  "events": [
+    {
+      "timestamp": "2026-11-19T23:00:00",
+      "lane": "[THREAD-OMEGA // ARCHIVE_EXUVIÆ]",
+      "module": "twins/triadic_kuramoto_cluster.py",
+      "residue_mod29": 8,
+      "summary": "Minimodules I-V indexed; Triadic Kuramoto peaks at H4 (120°) & H8 (240°) with R=0.9844."
+    },
+    {
+      "timestamp": "2026-11-21T18:41:21",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/blake_oak_mayfly_sieve.py",
+      "residue_mod29": 7,
+      "summary": "Blake/Oak/Mayfly visual triad unified: Sum Mod29=7 (W), XOR Mod29=18 (E)."
+    },
+    {
+      "timestamp": "2026-11-23T01:30:36",
+      "lane": "[THREAD-TWINS // KURAMOTO_CLUSTER]",
+      "module": "twins/mabinogion_mayan_triadic_sweep.py",
+      "residue_mod29": 1,
+      "summary": "12-Branch Mabinogion x Mayan Base-20 Sweep: 1 locks >=0.985; Peak R=0.9948 (08. Dream of Rhonabwy x Kin / Uinal Base-20 at H2)."
+    },
+    {
+      "timestamp": "2026-11-23T18:24:02",
+      "lane": "[THREAD-TWINS // KURAMOTO_CLUSTER]",
+      "module": "twins/mabinogion_mayan_triadic_sweep.py",
+      "residue_mod29": 1,
+      "summary": "12-Branch Mabinogion x Mayan Base-20 Sweep: 1 locks >=0.985; Peak R=0.9948 (08. Dream of Rhonabwy x Kin / Uinal Base-20 at H2)."
+    },
+    {
+      "timestamp": "2026-11-23T18:28:28",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/blake_oak_mayfly_sieve.py",
+      "residue_mod29": 7,
+      "summary": "Blake/Oak/Mayfly visual triad unified: Sum Mod29=7 (W), XOR Mod29=18 (E)."
+    },
+    {
+      "timestamp": "2026-11-23T18:41:06",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/blake_oak_mayfly_sieve.py",
+      "residue_mod29": 7,
+      "summary": "Blake/Oak/Mayfly visual triad unified: Sum Mod29=7 (W), XOR Mod29=18 (E)."
+    },
+    {
+      "timestamp": "2026-11-23T18:41:18",
+      "lane": "[THREAD-TWINS // KURAMOTO_CLUSTER]",
+      "module": "twins/mabinogion_mayan_triadic_sweep.py",
+      "residue_mod29": 1,
+      "summary": "12-Branch Mabinogion x Mayan Base-20 Sweep: 1 locks >=0.985; Peak R=0.9948 (08. Dream of Rhonabwy x Kin / Uinal Base-20 at H2)."
+    },
+    {
+      "timestamp": "2026-11-27T13:13:45",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 17]",
+      "residue_mod29": 26,
+      "summary": "Orthodox Cross 5x5 XOR (mean=61.63): Row='MMMVM', CrabRev='UKUUU', Runes=ᛄᛄᛄᚢᛄ (EA-EA-EA-U-EA), Mod29=26 (Y)."
+    },
+    {
+      "timestamp": "2026-11-27T13:13:45",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 18]",
+      "residue_mod29": 26,
+      "summary": "Orthodox Cross 5x5 XOR (mean=62.40): Row='MMMVM', CrabRev='UKUUU', Runes=ᛄᛄᛄᚢᛄ (EA-EA-EA-U-EA), Mod29=26 (Y)."
+    },
+    {
+      "timestamp": "2026-11-27T13:13:45",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 19]",
+      "residue_mod29": 26,
+      "summary": "Orthodox Cross 5x5 XOR (mean=62.40): Row='MMMVM', CrabRev='UKUUU', Runes=ᛄᛄᛄᚢᛄ (EA-EA-EA-U-EA), Mod29=26 (Y)."
+    },
+    {
+      "timestamp": "2026-11-27T13:13:45",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 21]",
+      "residue_mod29": 21,
+      "summary": "Orthodox Cross 5x5 XOR (mean=30.89): Row='AESUS', CrabRev='HMHTO', Runes=ᚩᚢᚪᚹᚪ (O-U-C/K-W-C/K), Mod29=21 (ING)."
+    },
+    {
+      "timestamp": "2026-11-27T21:22:13",
+      "lane": "[THREAD-OMEGA // ARCHIVE_EXUVIÆ]",
+      "module": "weaving_loom/holographic_grid_compressor.py [page 21: PAGE 21 // AUTO-CENTERED ORTHODOX CROSS 5×5 DECODER ✝️]",
+      "residue_mod29": 27,
+      "summary": "Collapsed 73 chars -> 5x5 Qubit Sigil ᛁᚪᛒᛞᚢ (I-C/K-B-D-U), Bloch(θ=98.7°, φ=335.2°)."
+    },
+    {
+      "timestamp": "2026-11-28T00:54:45",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 17]",
+      "residue_mod29": 26,
+      "summary": "Orthodox Cross 5x5 XOR (mean=61.63): Row='MMMVM', CrabRev='UKUUU', Runes=ᛄᛄᛄᚢᛄ (EA-EA-EA-U-EA), Mod29=26 (Y)."
+    },
+    {
+      "timestamp": "2026-11-28T00:54:45",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 18]",
+      "residue_mod29": 26,
+      "summary": "Orthodox Cross 5x5 XOR (mean=62.40): Row='MMMVM', CrabRev='UKUUU', Runes=ᛄᛄᛄᚢᛄ (EA-EA-EA-U-EA), Mod29=26 (Y)."
+    },
+    {
+      "timestamp": "2026-11-28T00:54:45",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 19]",
+      "residue_mod29": 26,
+      "summary": "Orthodox Cross 5x5 XOR (mean=62.40): Row='MMMVM', CrabRev='UKUUU', Runes=ᛄᛄᛄᚢᛄ (EA-EA-EA-U-EA), Mod29=26 (Y)."
+    },
+    {
+      "timestamp": "2026-11-28T00:54:45",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 21]",
+      "residue_mod29": 21,
+      "summary": "Orthodox Cross 5x5 XOR (mean=30.89): Row='AESUS', CrabRev='HMHTO', Runes=ᚩᚢᚪᚹᚪ (O-U-C/K-W-C/K), Mod29=21 (ING)."
+    },
+    {
+      "timestamp": "2026-11-28T01:32:51",
+      "lane": "[THREAD-OMEGA // ARCHIVE_EXUVIÆ]",
+      "module": "weaving_loom/holographic_grid_compressor.py [Cross Centroids Upper-Right=(2153, 1087) p.21 also mod 29=21? what's aesus]",
+      "residue_mod29": 11,
+      "summary": "Collapsed 41 chars -> 5x5 Qubit Sigil ᛒᚫᚢᛚᚷ (B-AE-U-L-G), Bloch(θ=103.1°, φ=136.6°)."
+    },
+    {
+      "timestamp": "2026-11-28T02:20:08",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 17]",
+      "residue_mod29": 26,
+      "summary": "6-Path Decode: Row='MMMVM', Diag='VU', Spiral='QME[LTRS]M', CrabRev='UKUUU', Mod29=26 (Y)."
+    },
+    {
+      "timestamp": "2026-11-28T02:20:08",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 18]",
+      "residue_mod29": 26,
+      "summary": "6-Path Decode: Row='MMMVM', Diag='VU', Spiral='QME[LTRS]M', CrabRev='UKUUU', Mod29=26 (Y)."
+    },
+    {
+      "timestamp": "2026-11-28T02:20:08",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 19]",
+      "residue_mod29": 26,
+      "summary": "6-Path Decode: Row='MMMVM', Diag='VU', Spiral='QME[LTRS]M', CrabRev='UKUUU', Mod29=26 (Y)."
+    },
+    {
+      "timestamp": "2026-11-28T02:20:08",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 21]",
+      "residue_mod29": 21,
+      "summary": "6-Path Decode: Row='AESUS', Diag='UH', Spiral='PEX·A', CrabRev='HMHTO', Mod29=21 (ING)."
+    },
+    {
+      "timestamp": "2026-11-28T02:22:52",
+      "lane": "[THREAD-MYTHOS]",
+      "module": "mythos/aesus_axis_mundi_sieve.py",
+      "residue_mod29": 22,
+      "summary": "Aesus/Axis Mundi World-Tree Sieve: Pillar mass=3240, World-Tree Mod29=22 (OE)."
+    },
+    {
+      "timestamp": "2026-11-28T12:46:43",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 17]",
+      "residue_mod29": 26,
+      "summary": "6-Path Decode: Row='MMMVM', Diag='VU', Spiral='QME[LTRS]M', CrabRev='UKUUU', Mod29=26 (Y)."
+    },
+    {
+      "timestamp": "2026-11-28T12:46:43",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 18]",
+      "residue_mod29": 26,
+      "summary": "6-Path Decode: Row='MMMVM', Diag='VU', Spiral='QME[LTRS]M', CrabRev='UKUUU', Mod29=26 (Y)."
+    },
+    {
+      "timestamp": "2026-11-28T12:46:43",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 19]",
+      "residue_mod29": 26,
+      "summary": "6-Path Decode: Row='MMMVM', Diag='VU', Spiral='QME[LTRS]M', CrabRev='UKUUU', Mod29=26 (Y)."
+    },
+    {
+      "timestamp": "2026-11-28T12:46:43",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 21]",
+      "residue_mod29": 21,
+      "summary": "6-Path Decode: Row='AESUS', Diag='UH', Spiral='PEX·A', CrabRev='HMHTO', Mod29=21 (ING)."
+    },
+    {
+      "timestamp": "2026-11-28T12:46:43",
+      "lane": "[THREAD-DELTA // PARSER_SIGHT]",
+      "module": "parsers/cross_dot_decoder.py [Page 60]",
+      "residue_mod29": 10,
+      "summary": "6-Path Decode: Row='[LTRS][LTRS][LTRS][LTRS][LTRS]', Diag='[LTRS][LTRS]', Spiral='[LTRS][LTRS][LTRS][LTRS][LTRS]', CrabRev='[LTRS][LTRS][LTRS][LTRS][LTRS]', Mod29=10 (I)."
+    },
+    {
+      "timestamp": "2026-11-28T17:14:53",
+      "lane": "[THREAD-ALPHA // METRONOME]",
+      "module": "parsers/camelot_cicada_harmonic_sieve.py",
+      "residue_mod29": 14,
+      "summary": "Camelot Wheel 24-Key Biphase Ring mapped to 12 Houses: B3 braid locks onto 8B->9B->10B."
+    },
+    {
+      "timestamp": "2026-11-29T02:32:47",
+      "lane": "[THREAD-ALPHA // METRONOME]",
+      "module": "parsers/instar_emergence_spectral_sieve.py [The_Instar_Emergence.mp3]",
+      "residue_mod29": 25,
+      "summary": "Instar 4D Spectral Sieve: Top peak=58.92 Hz, EnvSym=-0.5527, Chord=ᚢᛇᛝᛉᚪ (U-P-ING-X-C/K), Mod29=25 (AE)."
+    },
+    {
+      "timestamp": "2026-11-29T15:46:03",
+      "lane": "[THREAD-ALPHA // METRONOME]",
+      "module": "parsers/camelot_cicada_harmonic_sieve.py [The_Instar_Emergence.mp3]",
+      "residue_mod29": 25,
+      "summary": "Camelot 4D Sieve: EnvSym=-0.5527, Chord=ᚢᛇᛝᛉᚪ (U-P-ING-X-C/K), Mod29=25 (AE)."
+    },
+    {
+      "timestamp": "2026-11-29T15:46:09",
+      "lane": "[THREAD-ALPHA // METRONOME]",
+      "module": "parsers/camelot_cicada_harmonic_sieve.py [Interconnectedness.mp3]",
+      "residue_mod29": 3,
+      "summary": "Camelot 4D Sieve: EnvSym=+0.1359, Chord=ᛋᚦᛞᚱᛒ (S-TH-D-R-B), Mod29=3 (O)."
+    },
+    {
+      "timestamp": "2026-11-29T15:55:02",
+      "lane": "[THREAD-ALPHA // METRONOME]",
+      "module": "parsers/camelot_cicada_harmonic_sieve.py [mixtum_output.wav]",
+      "residue_mod29": 7,
+      "summary": "Camelot 4D Sieve: EnvSym=+0.7674, Chord=ᛄᛋᛄᛋᚪ (EA-S-EO-S-A), Mod29=7 (W)."
+    },
+    {
+      "timestamp": "2026-11-29T15:56:14",
+      "lane": "[THREAD-ALPHA // METRONOME]",
+      "module": "parsers/instar_emergence_spectral_sieve.py [mixtum_output.wav]",
+      "residue_mod29": 7,
+      "summary": "Instar 4D Spectral Sieve: Top peak=144.09 Hz, EnvSym=+0.7674, Chord=ᛄᛋᛄᛋᚪ (EA-S-EO-S-A), Mod29=7 (W)."
+    },
+    {
+      "timestamp": "2026-11-29T16:13:53",
+      "lane": "[THREAD-BRAVO // KAMEA]",
+      "module": "swarms/page44_camelot_bridge.py",
+      "residue_mod29": 26,
+      "summary": "Page 44 DJU BEI x Camelot 3B/12A Bridge: TokenSum=870, Coupled Mod29=26 (Y)."
+    },
+    {
+      "timestamp": "2026-11-29T16:16:28",
+      "lane": "[THREAD-TWINS // KURAMOTO_CLUSTER]",
+      "module": "twins/acoustic_kuramoto_cluster.py",
+      "residue_mod29": 22,
+      "summary": "Acoustic Kuramoto Cluster Peak at House 8 (240°): R=0.9519, Chord=ᚾᛗᚷ (Y-M-G), Sum=22 (OE)."
+    }
+  ]
+}
