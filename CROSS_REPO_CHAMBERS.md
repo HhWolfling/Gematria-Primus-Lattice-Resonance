@@ -1,4 +1,4 @@
-# 🏛 Cross-Repository Chamber Topology (`Lattice` ⇌ `Magicicada-Chorus-Rise`)
+# 🏛 Cross-Repository Chamber Topology (`Lattice` ⇌ `Magicicada-Chorus-Rise` ⇌ `Axis-Mundi`)
 
 This ledger links the deterministic $\mathbb{Z}_{29}$ symbolic engines in **`Gematria-Primus-Lattice-Resonance`**, the 4D acoustic & WebGL raymarching engines in **`Magicicada-Chorus-Rise`**, and the upcoming **`Axis-Mundi`** world-tree mythology repository.
 
