@@ -1,4 +1,4 @@
-{
+```{
   "schema_version": "1.0.0",
   "repository": "HhWolfling/Gematria-Primus-Lattice-Resonance",
   "modulus": 29,
@@ -528,3 +528,4 @@
   ],
   "concordance_sha256": "97caa3d8948a3aa5e8fcf6741bf772a26ebebb519862419729dfc71fe90ec33a"
 }
+```
